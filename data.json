@@ -78,8 +78,10 @@
     {
       "nom": "Resident Evil 3",
       "appid": 952060,
-      "statut": "available",
-      "prerequis": []
+      "statut": "locked",
+      "prerequis": [
+        "Resident Evil 2"
+      ]
     },
     {
       "nom": "Resident Evil 4",
@@ -122,8 +124,10 @@
     {
       "nom": "Horizon Forbidden West Complete Edition",
       "appid": 2420110,
-      "statut": "available",
-      "prerequis": []
+      "statut": "locked",
+      "prerequis": [
+        "Horizon Zero Dawn Remastered"
+      ]
     },
     {
       "nom": "Kena: Bridge of Spirits",
@@ -222,7 +226,29 @@
       "prerequis": [
         "Grand Theft Auto: Vice City - The Definitive Edition"
       ]
+    },
+    {
+      "nom": "Grand Theft Auto IV: The Complete Edition",
+      "appid": 12210,
+      "statut": "locked",
+      "prerequis": [
+        "Grand Theft Auto: San Andreas - The Definitive Edition"
+      ]
+    },
+    {
+      "nom": "Middle-earth: Shadow of Mordor",
+      "appid": 241930,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Middle-earth: Shadow of War",
+      "appid": 356190,
+      "statut": "locked",
+      "prerequis": [
+        "Middle-earth: Shadow of Mordor"
+      ]
     }
   ],
-  "publie": "2026-12-10T17:57:45+00:00"
+  "publie": "2026-12-10T18:02:50+00:00"
 }
