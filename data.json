@@ -156,7 +156,73 @@
       "appid": 360430,
       "statut": "available",
       "prerequis": []
+    },
+    {
+      "nom": "Shadow of the Tomb Raider: Definitive Edition",
+      "appid": 750920,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Ghost of Tsushima DIRECTOR'S CUT",
+      "appid": 2215430,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "UNCHARTED: Legacy of Thieves Collection",
+      "appid": 1659420,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Horizon Zero Dawn Remastered",
+      "appid": 2561580,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Resident Evil 2",
+      "appid": 883710,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Dying Light",
+      "appid": 239140,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Dying Light 2 Stay Human: Reloaded Edition",
+      "appid": 534380,
+      "statut": "locked",
+      "prerequis": [
+        "Dying Light"
+      ]
+    },
+    {
+      "nom": "Grand Theft Auto III - The Definitive Edition",
+      "appid": 1546970,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Grand Theft Auto: Vice City - The Definitive Edition",
+      "appid": 1546990,
+      "statut": "locked",
+      "prerequis": [
+        "Grand Theft Auto III - The Definitive Edition"
+      ]
+    },
+    {
+      "nom": "Grand Theft Auto: San Andreas - The Definitive Edition",
+      "appid": 1546995,
+      "statut": "locked",
+      "prerequis": [
+        "Grand Theft Auto: Vice City - The Definitive Edition"
+      ]
     }
   ],
-  "publie": "2026-12-10T17:31:57+00:00"
+  "publie": "2026-12-10T17:57:45+00:00"
 }
