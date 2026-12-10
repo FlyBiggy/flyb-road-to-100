@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "jeux": [
+    {
+      "nom": "BioShock Remastered",
+      "appid": 409710,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "BioShock 2 Remastered",
+      "appid": 409720,
+      "statut": "locked",
+      "prerequis": [
+        "BioShock Remastered"
+      ]
+    },
+    {
+      "nom": "BioShock Infinite",
+      "appid": 8870,
+      "statut": "locked",
+      "prerequis": [
+        "BioShock 2 Remastered"
+      ]
+    },
+    {
+      "nom": "Days Gone",
+      "appid": 1259420,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Detroit: Become Human",
+      "appid": 1222140,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Devil May Cry HD Collection",
+      "appid": 631510,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Devil May Cry 4 Special Edition",
+      "appid": 329050,
+      "statut": "locked",
+      "prerequis": [
+        "Devil May Cry HD Collection"
+      ]
+    },
+    {
+      "nom": "Devil May Cry 5",
+      "appid": 601150,
+      "statut": "locked",
+      "prerequis": [
+        "Devil May Cry 4 Special Edition"
+      ]
+    },
+    {
+      "nom": "DmC Devil May Cry",
+      "appid": 220440,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Fallout 4",
+      "appid": 377160,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Fallout: New Vegas",
+      "appid": 22380,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Resident Evil 3",
+      "appid": 952060,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Resident Evil 4",
+      "appid": 2050650,
+      "statut": "locked",
+      "prerequis": [
+        "Resident Evil 3"
+      ]
+    },
+    {
+      "nom": "The Last of Us Part II Remastered",
+      "appid": 2531310,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Firewatch",
+      "appid": 383870,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Hades",
+      "appid": 1145360,
+      "statut": "available",
+      "prerequis": [],
+      "succes": {
+        "obtenus": 0,
+        "total": 49
+      }
+    },
+    {
+      "nom": "Hades II",
+      "appid": 1145350,
+      "statut": "locked",
+      "prerequis": [
+        "Hades"
+      ]
+    },
+    {
+      "nom": "Horizon Forbidden West Complete Edition",
+      "appid": 2420110,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Kena: Bridge of Spirits",
+      "appid": 1954200,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Kingdom Come: Deliverance",
+      "appid": 379430,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Kingdom Come: Deliverance II",
+      "appid": 1771300,
+      "statut": "locked",
+      "prerequis": [
+        "Kingdom Come: Deliverance"
+      ]
+    },
+    {
+      "nom": "Lara Croft and the Temple of Osiris",
+      "appid": 289690,
+      "statut": "available",
+      "prerequis": []
+    },
+    {
+      "nom": "Mafia III: Definitive Edition",
+      "appid": 360430,
+      "statut": "available",
+      "prerequis": []
+    }
+  ],
+  "publie": "2026-12-10T17:31:57+00:00"
+}
