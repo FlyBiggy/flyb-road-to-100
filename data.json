@@ -182,8 +182,12 @@
     {
       "nom": "Horizon Zero Dawn Remastered",
       "appid": 2561580,
-      "statut": "available",
-      "prerequis": []
+      "statut": "active",
+      "prerequis": [],
+      "succes": {
+        "obtenus": 0,
+        "total": 79
+      }
     },
     {
       "nom": "Resident Evil 2",
@@ -250,5 +254,5 @@
       ]
     }
   ],
-  "publie": "2026-12-10T18:07:52+00:00"
+  "publie": "2026-12-12T11:06:56+00:00"
 }
