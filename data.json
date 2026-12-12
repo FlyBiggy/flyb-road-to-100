@@ -185,7 +185,7 @@
       "statut": "active",
       "prerequis": [],
       "succes": {
-        "obtenus": 0,
+        "obtenus": 2,
         "total": 79
       }
     },
@@ -254,5 +254,5 @@
       ]
     }
   ],
-  "publie": "2026-12-12T11:06:56+00:00"
+  "publie": "2026-12-12T17:37:23+00:00"
 }
